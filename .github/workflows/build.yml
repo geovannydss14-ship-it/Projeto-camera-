@@ -12,6 +12,9 @@ jobs:
       - name: Baixar código
         uses: actions/checkout@v5
 
+      - name: Extrair o zip
+        run: unzip -o UltraCameraPro_Source.zip -d projeto
+
       - name: Configurar Java
         uses: actions/setup-java@v5
         with:
